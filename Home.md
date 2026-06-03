@@ -1,1 +1,1 @@
-Welcome to the YumeBot wiki!
+wiki
